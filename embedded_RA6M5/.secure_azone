@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<azone>
+    <rzone name="R7FA6M5BF2CBG.rzone"/>
+    <partition>
+        <peripheral name="PORT0" group="PORT">
+            <slot name="P001" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT1" group="PORT">
+            <slot name="P108" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT3" group="PORT">
+            <slot name="P300" secure="true"/>
+            <slot name="P301" secure="true"/>
+            <slot name="P302" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT4" group="PORT">
+            <slot name="P400" secure="true"/>
+        </peripheral>
+        <peripheral name="ADC0" group="ADC" security=""/>
+        <peripheral name="GPT0" group="GPT" security=""/>
+        <peripheral name="SCI2" group="SCI" security=""/>
+        <peripheral name="ICU">
+            <slot name="IRQ0" secure="true"/>
+            <slot name="IRQ1" secure="true"/>
+            <slot name="IRQ2" secure="true"/>
+            <slot name="IRQ3" secure="true"/>
+        </peripheral>
+    </partition>
+</azone>

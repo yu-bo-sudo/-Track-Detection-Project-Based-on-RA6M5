@@ -1,0 +1,8 @@
+ra/arm/CMSIS-NN/Source/SVDFunctions/arm_svdf_get_buffer_sizes_s8.o: \
+ ../ra/arm/CMSIS-NN/Source/SVDFunctions/arm_svdf_get_buffer_sizes_s8.c \
+ D:/Rwork/mfcc/ra/arm/CMSIS-NN/Include/arm_nnfunctions.h \
+ D:/Rwork/mfcc/ra/arm/CMSIS-NN/Include/arm_nn_math_types.h \
+ D:/Rwork/mfcc/ra/arm/CMSIS-NN/Include/arm_nn_types.h
+D:/Rwork/mfcc/ra/arm/CMSIS-NN/Include/arm_nnfunctions.h:
+D:/Rwork/mfcc/ra/arm/CMSIS-NN/Include/arm_nn_math_types.h:
+D:/Rwork/mfcc/ra/arm/CMSIS-NN/Include/arm_nn_types.h:
